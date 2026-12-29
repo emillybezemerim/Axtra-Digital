@@ -1,140 +1,84 @@
-/* ==========================================================
-   Página Contatos - estilos específicos
-   Este arquivo organiza os estilos da página de Contatos.
-   Cores: #080705 (preto), #f3c81a (amarelo), #fff6de (creme)
-   ========================================================== */
-
-/* ---- bloco preto ---- */
-
-.banner-contatos{
+/* CONTATOS */
+.banner-contatos {
     display: grid;
     grid-template-columns: 1fr auto;
     grid-template-rows: 1fr auto 1fr;
-    align-items: center;
-    gap: 20px;
-    padding: 20px 10%;
-    height: auto;
-}
-
-.banner-contatos h1{
-    font-family: "Montserrat", sans-serif;
-    font-weight: 900;
-    font-size: 52px;
-    color: #f3c81a;
-    margin: 0;
+    column-gap: 60px;
+    row-gap: 0;
+    padding: 90px 10%;
 }
 
 .banner-contatos h1,
-.banner-contatos h2{
+.banner-contatos h2,
+.banner-contatos p,
+.banner-contatos .sobre-linha {
     grid-column: 1;
+}
+
+.banner-contatos h1,
+.banner-contatos h2 {
     align-self: end;
-    margin: 0 0 10px;
-    padding-left: 0;
 }
 
-.sobre-linha {
-    display: block;
-    width: 100px;
-    margin: 8px 0;
-    grid-column: 1;
+.banner-contatos p {
+    align-self: start;
+    max-width: 450px;
+    margin: 0;
 }
 
-#celular{
+#celular {
     grid-column: 2;
     grid-row: 1 / 4;
     width: 300px;
-    max-width: 100%;
-    display: block;
-    margin: 0;
 }
 
-.banner-contatos{
-    display: grid;
-    grid-template-columns: 1fr auto;
-    column-gap: 20px;
-    align-items: center;
-    padding: 20px 10%;
-    height: auto;
-}
-
-.banner-contatos p{
-    grid-column: 1;
-    align-self: start;
-    margin: 0;
-    padding-left: 0;
-    max-width: 450px;
-    color: #fff6de;
-    font-family: "Poppins", sans-serif;
-    font-size: 18px;
-}
-
-/* ---- bloco amarelo ---- */
-
-.pagina-contato{
-    width: 100%;
-    padding-top: 80px;
-    padding-bottom: 80px;
-    height: auto;
-    background-color: #f3c81a;
+.pagina-contato {
+    background: #f3c81a;
     border-radius: 40px 40px 0 0;
     align-items: stretch;
 }
 
 .pagina-contato aside,
-.pagina-contato article{
-    flex: 1 1 300px;
-    margin: 0;
-    padding: 0;
-}
-
-.pagina-contato aside,
-.pagina-contato article{
+.pagina-contato article {
     padding: 36px;
     border-radius: 10px;
 }
 
-.pagina-contato aside{
+.pagina-contato aside {
     border: 2px solid #080705;
 }
 
-.pagina-contato article{
+.pagina-contato article {
     background: #080705;
 }
 
-.pagina-contato h3{
-    font-family: "Montserrat", sans-serif;
-    text-align: left;
+.pagina-contato h3 {
     margin: 0 0 20px;
     color: #080705;
 }
 
-.pagina-contato article h3{
+.pagina-contato article h3 {
     color: #f3c81a;
 }
 
-.pagina-contato article p{
+.pagina-contato article p {
     margin: 0 0 30px;
-    padding: 0;
-    text-align: left;
 }
 
-.pagina-contato address{
+.pagina-contato address {
     font-family: "Poppins", sans-serif;
-    font-style: normal;
     color: #080705;
     margin-bottom: 30px;
-    max-width: 380px;
 }
 
-.pagina-contato ul{
+.pagina-contato ul {
     display: flex;
     gap: 15px;
-    list-style: none;
     margin: 0 0 20px;
     padding: 0;
 }
 
-.pagina-contato li a{
+.pagina-contato li a {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -144,29 +88,23 @@
     border-radius: 50%;
 }
 
-.pagina-contato .contatos-icon{
+.pagina-contato .contatos-icon {
     width: 24px;
     height: 24px;
-    border-color:#080705;
-    object-fit: contain;
     filter: brightness(0);
-    transform: translate(3px, -3px);
 }
 
-.botao{
+.botao {
     display: inline-block;
     padding: 18px 36px;
-    border-radius: 50px;
-    background-color: #080705;
+    background: #080705;
     color: #f3c81a;
-    font-family: "Montserrat", sans-serif;
-    text-decoration: none;
-    font-weight: bold;
-
     border: 3px solid #080705;
+    border-radius: 50px;
+    font-family: "Montserrat", sans-serif;
     font-weight: 700;
     font-size: 18px;
-    transition: transform 0.3s ease, background 0.3s ease, color 0.3s ease;    
+    transition: .3s;
 }
 
 .botao:hover {
@@ -175,115 +113,34 @@
     transform: translateY(-4px);
 }
 
-.pagina-contato article .botao{
+.pagina-contato article .botao {
     background: #f3c81a;
     color: #080705;
     border-color: #f3c81a;
 }
 
-.pagina-contato article .botao:hover{
+.pagina-contato article .botao:hover {
     background: transparent;
     color: #f3c81a;
 }
 
-.banner-contatos{
-    grid-template-rows: 1fr auto 1fr;
-}
-
-.banner-contatos p{
-    padding-left: 0;
-}
-
-/* ---- tablet ---- */
-
-@media (max-width: 1000px){
-    .banner-contatos{
-    grid-template-columns: 1fr;
-    min-height: auto;
-    padding: 48px 20px;
-    grid-template-rows: none;
-    }
-
-    .banner-contatos h2,
-    .banner-contatos p,
-    #celular{
-        grid-column: 1;
-    }
-
-    .banner-contatos p{
-        width: 100%;
-        max-width: none;
-        text-align: left;
-    }
-    #celular{
-        grid-row: auto;
-        width: 220px;
-        margin: 24px auto 0;
-    }
-
-    .pagina-contato{
-        padding: 48px 20px;
-    }
-}
-
-/* ---- celular ---- */
-
-@media (max-width: 800px){
-    .banner-contatos{
+@media (max-width: 1000px) {
+    .banner-contatos {
         grid-template-columns: 1fr;
-        min-height: auto;
-        padding: 48px 20px;
         grid-template-rows: none;
+        padding: 64px 6%;
     }
 
-    .banner-contatos h2,
-    .banner-contatos p,
-    #celular{
+    #celular {
         grid-column: 1;
-    }
-
-    .banner-contatos p{
-        width: 100%;
-        max-width: none;
-        text-align: left;
-    }
-
-    #celular{
         grid-row: auto;
         width: 220px;
         margin: 24px auto 0;
     }
+}
 
-    .pagina-contato{
+@media (max-width: 800px) {
+    .banner-contatos {
         padding: 48px 20px;
     }
-
-    #logo {
-        width: 125px;
-}
-
-    nav {
-        gap: 10px;
-        display: flex;
-        flex-direction: row;
-        flex-wrap: nowrap;
-}
-
-    nav ul {
-        display: flex;
-        flex-direction: row;
-        gap: 10px;
-        padding: 10px 0;
-        flex-wrap: nowrap;
-}
-
-    nav a {
-        font-size: 13px;
-        white-space: nowrap;
-}
-
-    .banner-contatos h1{
-        font-size: 32px;
-}
-
 }
